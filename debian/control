@@ -1,0 +1,41 @@
+Source: fet 
+Section: misc
+Priority: optional
+Maintainer: LliureX Team <lliurex@gva.es> 
+Rules-Requires-Root: no
+Build-Depends:
+ debhelper-compat (= 13),
+ qt6-base-dev,
+ qt6-base-dev-tools
+Standards-Version: 4.6.2
+Homepage: https://portal.edu.gva.es/lliurex/va
+#Vcs-Browser: https://salsa.debian.org/debian/prueba
+Vcs-Git: https://github.com/lliurex/fet 
+
+Package: fet
+Architecture: all
+Multi-Arch: foreign
+Depends:
+ ${shlibs:Depends},
+ ${misc:Depends},
+Description: timetable generator
+ FET is a program for automatically generating the timetable of a school,
+ high-school or university.
+ .
+ Usually, FET is able to solve a complicated timetable in maximum 5-20 minutes.
+ For simpler timetables, it may take a shorter time, under 5 minutes (in some
+ cases, a matter of seconds). For extremely difficult timetables, it may take
+ a longer time, a matter of hours.
+
+Package: fet-data
+Architecture: all
+Multi-Arch: foreign
+Depends:
+ ${shlibs:Depends},
+ ${misc:Depends},
+Description: timetable generator - documentation and examples
+ FET is a program for automatically generating the timetable of a school,
+ high-school or university.
+ .
+ This package contains architecture-independent files such as a lot of
+ examples and documentation on the used algorithm.
