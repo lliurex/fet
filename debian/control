@@ -5,8 +5,8 @@ Maintainer: LliureX Team <lliurex@gva.es>
 Rules-Requires-Root: no
 Build-Depends:
  debhelper-compat (= 13),
- qt6-base-dev,
- qt6-base-dev-tools
+ qtbase5-dev,
+ qtbase5-dev-tools
 Standards-Version: 4.6.2
 Homepage: https://portal.edu.gva.es/lliurex/va
 #Vcs-Browser: https://salsa.debian.org/debian/prueba
